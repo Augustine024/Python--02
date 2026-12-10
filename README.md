@@ -51,3 +51,6 @@ python replay_states.py
 - 数据划分、模型拟合和任务 1–3 的输出入口。 [main.py](main.py)
 - 四个必做绘图函数与训练回放的单帧绘图函数。 [tasks.py](tasks.py)
 - 训练状态读取和三联图输出入口。 [replay_states.py](replay_states.py)
+
+##overleaf链接
+https://www.overleaf.com/project/6b0798d368ef0595bc43841a/share#0933b70f23445b795ddf497b44bc024176bafaf2d4517cda
